@@ -14,8 +14,9 @@ const TRANSLATIONS = {
     heroSubtitle:
       "Three free, interactive platforms that translate Regulation (EU) 2023/1115 (as amended by Regulation (EU) 2025/2650) into practical guidance for businesses, governments, and operational teams preparing for EU market access.",
 
-    factDeadlineLabel: "Enforcement Deadlines",
-    factDeadlineValue: "30 Dec 2026 (large/medium) · 30 Jun 2027 (micro/small)",
+    factDeadlineLabel: "EU Enforcement (Art. 38)",
+    factDeadlineValue:
+      "30 Dec 2026 (all EUTR-covered timber & Large/Medium operators) • 30 June 2027 (Micro/Small operators — non-EUTR products only)",
     factProofsLabel: "3 Mandatory Proofs",
     factProofsValue: "Deforestation-free (post–31 Dec 2020) · 100% Legal · Plot GPS",
     factAccessLabel: "Access",
@@ -102,8 +103,9 @@ const TRANSLATIONS = {
     heroSubtitle:
       "Trois plateformes gratuites et interactives qui traduisent le Règlement (UE) 2023/1115 (tel que modifié par le Règlement (UE) 2025/2650) en conseils pratiques pour les entreprises, les gouvernements et les équipes opérationnelles.",
 
-    factDeadlineLabel: "Échéances d’application",
-    factDeadlineValue: "30 déc. 2026 (grandes/moyennes) · 30 juin 2027 (micro/petites)",
+    factDeadlineLabel: "Application UE (art. 38)",
+    factDeadlineValue:
+      "30 déc. 2026 (tout le bois couvert par le RBUE et opérateurs grands/moyens) • 30 juin 2027 (micro/petits opérateurs — produits hors RBUE uniquement)",
     factProofsLabel: "3 preuves obligatoires",
     factProofsValue: "Zéro déforestation (après 31 déc. 2020) · 100 % légal · GPS parcelle",
     factAccessLabel: "Accès",
@@ -190,8 +192,9 @@ const TRANSLATIONS = {
     heroSubtitle:
       "Tres plataformas gratuitas e interactivas que convierten el Reglamento (UE) 2023/1115 (modificado por el Reglamento (UE) 2025/2650) en orientación práctica para empresas, gobiernos y equipos operativos.",
 
-    factDeadlineLabel: "Plazos de aplicación",
-    factDeadlineValue: "30 dic. 2026 (grandes/medianas) · 30 jun. 2027 (micro/pequeñas)",
+    factDeadlineLabel: "Aplicación UE (art. 38)",
+    factDeadlineValue:
+      "30 dic. 2026 (toda la madera cubierta por el EUTR y operadores grandes/medianos) • 30 jun. 2027 (micro y pequeños operadores — solo productos no EUTR)",
     factProofsLabel: "3 pruebas obligatorias",
     factProofsValue: "Libre de deforestación (tras 31 dic. 2020) · 100 % legal · GPS parcela",
     factAccessLabel: "Acceso",
