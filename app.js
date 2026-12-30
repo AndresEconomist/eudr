@@ -12,7 +12,7 @@ const TRANSLATIONS = {
     heroEyebrow: "EU DEFORESTATION REGULATION (EUDR) • RESOURCE PORTAL",
     heroTitle: "Choose the right EUDR tool for your role",
     heroSubtitle:
-      "Three free, interactive platforms that translate Regulation (EU) 2023/1115 (as amended by Regulation (EU) 2025/2650) into practical guidance for businesses, governments, and operational teams preparing for EU market access.",
+      "Three free, interactive tools that turn the EU’s deforestation-free trade rules into plain, step-by-step guidance—helping businesses, governments, and field teams keep exporting to Europe.",
 
     factDeadlineLabel: "EU Enforcement (Art. 38)",
     factDeadlineValue:
@@ -101,7 +101,7 @@ const TRANSLATIONS = {
     heroEyebrow: "RÈGLEMENT EUROPÉEN CONTRE LA DÉFORESTATION (RDUE) • PORTAIL",
     heroTitle: "Choisissez l’outil RDUE adapté à votre rôle",
     heroSubtitle:
-      "Trois plateformes gratuites et interactives qui traduisent le Règlement (UE) 2023/1115 (tel que modifié par le Règlement (UE) 2025/2650) en conseils pratiques pour les entreprises, les gouvernements et les équipes opérationnelles.",
+      "Trois outils gratuits et interactifs qui traduisent les règles européennes « zéro déforestation » en conseils simples et étape par étape, pour aider les entreprises, les gouvernements et les équipes de terrain à continuer d’exporter vers l’Europe.",
 
     factDeadlineLabel: "Application UE (art. 38)",
     factDeadlineValue:
@@ -190,7 +190,7 @@ const TRANSLATIONS = {
     heroEyebrow: "REGLAMENTO EUROPEO SOBRE DEFORESTACIÓN (EUDR) • PORTAL",
     heroTitle: "Elige la herramienta EUDR adecuada para tu rol",
     heroSubtitle:
-      "Tres plataformas gratuitas e interactivas que convierten el Reglamento (UE) 2023/1115 (modificado por el Reglamento (UE) 2025/2650) en orientación práctica para empresas, gobiernos y equipos operativos.",
+      "Tres herramientas gratuitas e interactivas que convierten las normas europeas contra la deforestación en orientación clara y paso a paso, para ayudar a empresas, gobiernos y equipos en terreno a seguir exportando a Europa.",
 
     factDeadlineLabel: "Aplicación UE (art. 38)",
     factDeadlineValue:
